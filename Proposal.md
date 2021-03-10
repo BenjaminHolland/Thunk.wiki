@@ -42,6 +42,8 @@ The user has loaded firmware that communicates with their android device over Bl
 * Speaker Module OR Buzzer Module (LOUD)
 * 8 7-15-segment displays
 * 1 1" low-res LED display
+  * [This thing](https://www.adafruit.com/product/3787)
+  * [Or maybe this one](https://www.amazon.com/SSD1306-Display-MELIFE-Module-Arduino/dp/B087CW1YLK/ref=sr_1_10?dchild=1&keywords=oled+spi&qid=1615393561&sr=8-10)
 * 1-5 tricolor LED/instant button combo that can be made flush
   * [Example](https://www.rjselectronics.com/products/led-tactile-switches-spd2t-push-button-switch/)
   * [Use Keyboard Key?](https://www.aliexpress.com/item/32814736846.html?spm=a2g0o.productlist.0.0.155349d3NXCxu6&algo_pvid=fad3025d-9e72-4271-b743-9aa722d5c081&algo_expid=fad3025d-9e72-4271-b743-9aa722d5c081-15&btsid=0b0a556f16153993509285787e1bbd&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)

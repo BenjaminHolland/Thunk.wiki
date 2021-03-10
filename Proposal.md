@@ -42,7 +42,8 @@ The user has loaded firmware that communicates with their android device over Bl
 * Speaker Module OR Buzzer Module (LOUD)
 * 8 7-15-segment displays
 * 1 1" low-res LED display
-* 1 tricolor LED/instant button combo that can be made flush
+* 1-5 tricolor LED/instant button combo that can be made flush
+  * [Example](https://www.rjselectronics.com/products/led-tactile-switches-spd2t-push-button-switch/)
 * 2 instant buttons that can be made flush
 
  

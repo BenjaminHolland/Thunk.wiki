@@ -41,7 +41,11 @@ The user has loaded firmware that communicates with their android device over Bl
 * IMU Module
 * Speaker Module OR Buzzer Module (LOUD)
 * 8 7-15-segment displays
-* 1 1" low-res LED display
+  * Need to be SPI/I2C to prevent a cluster-F of wires.
+  
+* 1 ~1" low-res LED display
+  * Monochrome OLED is sufficient
+  * Square aspect preferred for orientability
   * [This thing](https://www.adafruit.com/product/3787)
   * [Or maybe this one](https://www.amazon.com/SSD1306-Display-MELIFE-Module-Arduino/dp/B087CW1YLK/ref=sr_1_10?dchild=1&keywords=oled+spi&qid=1615393561&sr=8-10)
   * [Adafruit OLED](https://www.adafruit.com/product/4741)

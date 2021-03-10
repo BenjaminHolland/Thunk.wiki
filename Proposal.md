@@ -44,6 +44,7 @@ The user has loaded firmware that communicates with their android device over Bl
 * 1 1" low-res LED display
 * 1-5 tricolor LED/instant button combo that can be made flush
   * [Example](https://www.rjselectronics.com/products/led-tactile-switches-spd2t-push-button-switch/)
+  * [Use Keyboard Key?](https://www.aliexpress.com/item/32814736846.html?spm=a2g0o.productlist.0.0.155349d3NXCxu6&algo_pvid=fad3025d-9e72-4271-b743-9aa722d5c081&algo_expid=fad3025d-9e72-4271-b743-9aa722d5c081-15&btsid=0b0a556f16153993509285787e1bbd&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)
 * 2 instant buttons that can be made flush
 
  

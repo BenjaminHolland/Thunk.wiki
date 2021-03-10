@@ -23,6 +23,11 @@ The bottom of the cube has a 1-inch monochrome LED display in the center of the 
 
 The top of the cube has a single button with an integrated tricolor LED, and two buttons to the left and right, all flush with the surface. These buttons allow interaction with the device without reprogramming it.
 
+### Alternative Button Layout
+Instead of having 3 buttons on a single side, it might be better to have a single tricolor LED button on each non-axial side, as well as one on top. 
+In the POWER USER scenario, it would be a better user experience to have play be the "top" button while the buttons on the sides control track switching. 
+Why LED Buttons? I want RGB OK?! ITS COOL.
+
 ## User Story: Timer
 Assume the user has loaded appropriate firmware to the device (We should provide this), and the cube is charged.
 The user wants to set a timer. The user finds the Thunk, and picks it up, waking the cube, which displays 5, 10, 15, and 20 on it's non-axial sides. The user sets the cube down with the side reading 5 facing up. The display updates to be properly oriented and read "05:00" and begins counting down. When the timer expires, the cube emits some noise for a time, waits for 30 seconds, and then enters sleep mode.
@@ -39,5 +44,6 @@ The user has loaded firmware that communicates with their android device over Bl
 * 1 1" low-res LED display
 * 1 tricolor LED/instant button combo that can be made flush
 * 2 instant buttons that can be made flush
+
  
 

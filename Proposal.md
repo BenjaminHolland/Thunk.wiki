@@ -15,4 +15,29 @@ Should have a smooth finish with no flex, and feel like a single, cohesive unit.
 * The product should be accessible via Bluetooth to allow for software control.
 * The product should be repairable. Each part should be user replaceable, with the possible exception of the main board if we choose to custom print one. The specs for such a board should be public, and not use difficult to find or licensed parts. 
 
+# Non-Technical Description
+Product is a fist sized cube with rounded edges. Graspable by one entire adult hand (think "hand slot" in an RPG). 3"x3"x3" outer dimensions seems a reasonable starting point. 
+
+The front, back, left, and right sides of the cube have either 2 7-segment displays or a single 24x24-ish monochrome panel in the center of the face. Each of these displays is behind a protective layer of some appropriately transparent material. These panels are intended to display the times that will be set by rotating the cube so that the given face is "up". A bonus feature might be to increase this to 15-segment displays instead, which would allow a user to support non-time actions easily. 
+The bottom of the cube has a 1-inch monochrome LED display in the center of the face, protected by a layer of protective material flush with the surface of the cube.   The primary display displays countdown information. The buttons are intended to be used as inputs to the running program.
+
+The top of the cube has a single button with an integrated tricolor LED, and two buttons to the left and right, all flush with the surface. These buttons allow interaction with the device without reprogramming it.
+
+## User Story: Timer
+Assume the user has loaded appropriate firmware to the device (We should provide this), and the cube is charged.
+The user wants to set a timer. The user finds the Thunk, and picks it up, waking the cube, which displays 5, 10, 15, and 20 on it's non-axial sides. The user sets the cube down with the side reading 5 facing up. The display updates to be properly oriented and read "05:00" and begins counting down. When the timer expires, the cube emits some noise for a time, waits for 30 seconds, and then enters sleep mode.
+
+## User Story: POWER USER
+The user has loaded firmware that communicates with their android device over Bluetooth and registering it as a media controller, and will send an intent to the device that will start Spotify with a given playlist per side. The user picks up the cube, waking it from sleep mode. The user sets it down on face 1, which starts country music playing on the phone, which passes metadata about the played song down to the cube which is displayed on the face. The user rotates the cube to face 2, which starts techno playing. The user presses one of the buttons on the "back" of the device, which advances to the next track. The user gets tired of techno, and puts the cube bottom down, stopping playback.
+
+# Required Components
+* Small Programmable SOC
+* Bluetooth Module
+* IMU Module
+* Speaker Module OR Buzzer Module (LOUD)
+* 8 7-15-segment displays
+* 1 1" low-res LED display
+* 1 tricolor LED/instant button combo that can be made flush
+* 2 instant buttons that can be made flush
+ 
 
